@@ -1,0 +1,120 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  darkMode: "class",
+  content: [
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        "on-background": "#1f1b14",
+        "surface-container-highest": "#ebe1d6",
+        "primary-fixed-dim": "#ffb68f",
+        "tertiary-fixed": "#ffdcc0",
+        "on-primary": "#ffffff",
+        "surface-container-high": "#f0e7dc",
+        "surface-dim": "#e2d9ce",
+        "on-secondary-fixed-variant": "#2c4092",
+        "tertiary-container": "#b9987c",
+        "surface-container-lowest": "#ffffff",
+        primary: "#9c4400",
+        "surface-bright": "#fff8f3",
+        "surface-container": "#f6ece1",
+        "surface-variant": "#ebe1d6",
+        "surface-tint": "#9c4400",
+        background: "#fff8f3",
+        secondary: "#4558ac",
+        "primary-container": "#f47d31",
+        "on-tertiary-container": "#48301b",
+        error: "#ba1a1a",
+        "outline-variant": "#dec1b3",
+        "on-secondary-container": "#24388a",
+        "on-error": "#ffffff",
+        "on-tertiary-fixed-variant": "#5b422b",
+        "secondary-container": "#94a6ff",
+        outline: "#8a7266",
+        "tertiary-fixed-dim": "#e4c0a2",
+        "on-primary-fixed": "#331200",
+        "on-secondary-fixed": "#001356",
+        surface: "#fff8f3",
+        "inverse-on-surface": "#f9efe4",
+        "surface-container-low": "#fcf2e7",
+        tertiary: "#755940",
+        "error-container": "#ffdad6",
+        "on-primary-fixed-variant": "#773200",
+        "on-surface-variant": "#574238",
+        "primary-fixed": "#ffdbca",
+        "inverse-primary": "#ffb68f",
+        "on-primary-container": "#5c2500",
+        "on-secondary": "#ffffff",
+        "on-tertiary-fixed": "#2a1705",
+        "on-surface": "#1f1b14",
+        "inverse-surface": "#353028",
+        "on-tertiary": "#ffffff",
+        "on-error-container": "#93000a",
+        "secondary-fixed-dim": "#b9c3ff",
+        "secondary-fixed": "#dde1ff",
+      },
+      borderRadius: {
+        DEFAULT: "1rem",
+        lg: "2rem",
+        xl: "3rem",
+        full: "9999px",
+      },
+      fontFamily: {
+        sans: ["Be Vietnam Pro", "sans-serif"],
+        display: ["Plus Jakarta Sans", "sans-serif"],
+      },
+      fontSize: {
+        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+        "display-lg": [
+          "48px",
+          {
+            lineHeight: "56px",
+            letterSpacing: "-0.02em",
+            fontWeight: "700",
+          },
+        ],
+        "headline-md": ["24px", { lineHeight: "32px", fontWeight: "600" }],
+        "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+        "headline-lg": ["32px", { lineHeight: "40px", fontWeight: "700" }],
+        "label-md": [
+          "14px",
+          {
+            lineHeight: "20px",
+            letterSpacing: "0.05em",
+            fontWeight: "600",
+          },
+        ],
+      },
+      maxWidth: {
+        container: "1200px",
+      },
+      animation: {
+        "fade-up": "fadeUp 0.6s ease-out forwards",
+        "fade-in": "fadeIn 0.5s ease-out forwards",
+        float: "float 6s ease-in-out infinite",
+      },
+      keyframes: {
+        fadeUp: {
+          "0%": { opacity: "0", transform: "translateY(24px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
+        },
+        fadeIn: {
+          "0%": { opacity: "0" },
+          "100%": { opacity: "1" },
+        },
+        float: {
+          "0%, 100%": { transform: "rotate(2deg) translateY(0px)" },
+          "50%": { transform: "rotate(2deg) translateY(-10px)" },
+        },
+      },
+    },
+  },
+  plugins: [],
+};
+
+export default config;
